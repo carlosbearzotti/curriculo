@@ -5,9 +5,9 @@ function projetos(section) {
     <div class="content">
 
         <div class="card">
-          <h3>UnicefChallenge</h3>
+          <h3>EducaChain (Ideathon UNICEF)</h3>
           <div class="img-wrapper">
-            <img src="./assets/images/projects/UNICEF_Logo.png.jpg" alt="Logo do projeto UnicefChallenge" style="max-width: 50%; height: auto;" />
+            <img src="./assets/images/projects/educachain-demo.jpg" alt="Tela da demonstração do EducaChain" />
             <div class="buttons">
               <a href="https://github.com/carlosbearzotti/unicefChallenge" target="_blank" rel="noopener noreferrer" title="Repositório no Github">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
@@ -17,8 +17,8 @@ function projetos(section) {
               </a>
             </div>
           </div>
-          <p>Desenvolvimento de um sistema de pontuação escolar e tokenomics estruturado com contratos inteligentes. Implementação de regras de ranqueamento e distribuição de recompensas, aplicando os padrões ERC-20 (para tokens fungíveis/pontuação) e ERC-1155 (para gestão otimizada de múltiplos ativos e conquistas), focados na gamificação educacional.</p>
-          <p>Solidity - Padrão ERC-1155 e ERC-20 - Smart Contracts</p>
+          <p>Prova de conceito de blockchain como infraestrutura para a educação: certificados de conclusão registrados onchain, avaliação da qualidade de ensino e incentivos em token (EDU) para alunos e professores. A demonstração simula o contrato no navegador e permite alternar entre os papéis de plataforma, escola, professor e aluno.</p>
+          <p>Solidity - ERC-20 / ERC-3643 - Go - JavaScript</p>
         </div>
 
         <div class="card">
@@ -39,9 +39,9 @@ function projetos(section) {
         </div>
 
         <div class="card">
-          <h3>Trabalho de Conclusão de Curso (TCC): Ecossistema de Gestão de Restaurantes e Delivery</h3>
+          <h3>TCC: ERP para Lanchonete e Delivery</h3>
           <div class="img-wrapper">
-            <img src="./assets/images/Languages/python.png" alt="Ícone Python" style="width: 8rem; height: 8rem; object-fit: contain; margin: 1.5rem auto; display: block;" />
+            <img src="./assets/images/projects/tcc-demo.jpg" alt="Painel de vendas da demonstração do ERP" />
             <div class="buttons">
               <a href="https://github.com/carlosbearzotti/TCC_DEMO" target="_blank" rel="noopener noreferrer" title="Repositório no Github">
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
@@ -51,8 +51,8 @@ function projetos(section) {
               </a>
             </div>
           </div>
-          <p>Desenvolvimento de uma plataforma ponta a ponta (inspirada no modelo Anota Ai), integrando o sistema de gestão do estabelecimento com uma aplicação dedicada para a logística de entregadores. Estruturação avançada de schemas de banco de dados para suportar o ciclo completo do pedido, turnos, rastreamento de entregas e rotinas de logs de auditoria.</p>
-          <p>Python - PostgreSQL - Bancos Relacionais - APIs REST</p>
+          <p>Trabalho de Conclusão de Curso: sistema de gestão que integra pedidos de balcão e delivery, fila da cozinha, aplicativo do entregador com confirmação por PIN, estoque por ficha técnica, financeiro e permissões por perfil com trilha de auditoria. A demonstração tem acesso rápido para cada perfil.</p>
+          <p>Python - Django REST - PostgreSQL - Next.js - TypeScript - Docker</p>
         </div>
 
         <div class="card">
